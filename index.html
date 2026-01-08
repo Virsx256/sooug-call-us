@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اتصل بنا - فريق دعم Sooug</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Cairo Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* --- Reset & Fonts --- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+      background: #f9faff; 
+      color: #333; 
+      font-family: 'Cairo', sans-serif;
+    }
+
+    /* --- Container --- */
+    .container {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 40px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    h1, h2 {
+      color: #007bff;
+      font-weight: 600;
+    }
+
+    h1 { font-size: 2.5rem; margin-bottom: 20px; animation: slideDown 1s ease forwards; }
+    h2 { font-size: 1.2rem; margin-top: 50px; color: #555; }
+
+    p.subtitle {
+      color: #555;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+      font-weight: 400;
+    }
+
+    /* --- Contact Buttons --- */
+    .contact-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin-bottom: 50px;
+    }
+
+    .contact-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 20px 30px;
+      border-radius: 50px;
+      background: #007bff;
+      color: #fff;
+      font-size: 1.2rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 6px 20px rgba(0,123,255,0.3);
+    }
+
+    .contact-btn i { font-size: 1.4rem; }
+
+    .contact-btn:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,123,255,0.4);
+    }
+
+    /* --- Responsible Section (small hint) --- */
+    .responsibles {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .responsible-card {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #f0f4ff;
+      color: #007bff;
+      padding: 10px 15px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      box-shadow: 0 4px 12px rgba(0,123,255,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .responsible-card i { color: #007bff; }
+
+    .responsible-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 18px rgba(0,123,255,0.2);
+    }
+
+    /* --- Animations --- */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideDown {
+      0% { opacity: 0; transform: translateY(-50px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* --- Footer --- */
+    footer {
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: #777;
+      font-weight: 400;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>تواصل معنا</h1>
+    <p class="subtitle">فريق دعم تطبيق <strong>سوقكم أونلاين - Sooug</strong> موجود دائمًا لمساعدتك. اختر الطريقة الأنسب للتواصل معنا:</p>
+
+    <div class="contact-buttons">
+      <a href="https://www.facebook.com/share/1RZ7NA2aa4/" target="_blank" class="contact-btn">
+        <i class="fab fa-facebook-f"></i> Facebook
+      </a>
+      <a href="https://wa.me/201141284135" target="_blank" class="contact-btn">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+      </a>
+      <a href="https://t.me/dev_abdallah_khaled" target="_blank" class="contact-btn">
+        <i class="fab fa-telegram-plane"></i> Telegram
+      </a>
+    </div>
+
+    <!-- Responsible Section Small -->
+    <h2>المسؤولين عن الدعم</h2>
+    <div class="responsibles">
+      <div class="responsible-card">
+        <i class="fas fa-shield-alt"></i>
+        <span>عبدالله خالد</span>
+      </div>
+      <div class="responsible-card">
+        <i class="fas fa-shield-alt"></i>
+        <span>أبوبكر الفاروق</span>
+      </div>
+    </div>
+
+    <footer>© 2026 Sooug - جميع الحقوق محفوظة</footer>
+  </div>
+
+  <script>
+    // تأثير عند الضغط على أزرار التواصل
+    const buttons = document.querySelectorAll('.contact-btn');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.style.transform = 'scale(0.95)';
+        setTimeout(() => { btn.style.transform = 'scale(1)'; }, 150);
+      });
+    });
+  </script>
+</body>
+</html>
